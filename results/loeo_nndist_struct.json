@@ -1,0 +1,471 @@
+{
+  "scores_file": "<daten>/scores_calib_asym-max_seed-max.csv",
+  "tcrdist_features_file": null,
+  "records_total": 2642,
+  "records_after_exclude": 2034,
+  "excluded_epitopes": [
+    "CINGVCWTV",
+    "LLWNGPMAV",
+    "LTDEMIAQY"
+  ],
+  "features": [
+    "nndist",
+    "ipsae_d0dom_beta",
+    "pae_iface_tcr"
+  ],
+  "norm": "all",
+  "norms_reported": [
+    "mcclish",
+    "frac",
+    "raw"
+  ],
+  "max_fpr": 0.1,
+  "nan_policy": "worst",
+  "neg_weight": 2.0,
+  "conventions": {
+    "drop_ambiguous": {
+      "n": 1782,
+      "n_pos": 910,
+      "n_studies": 0,
+      "singles": {
+        "ipsae_d0dom_alpha": {
+          "macro": 0.6304992383935597,
+          "per_epitope": {
+            "GILGFVFTL": 0.6067122103497237,
+            "GLCTLVAML": 0.6351674641148326,
+            "NLVPMVATV": 0.7269893590340726,
+            "TTDPSFLGRY": 0.5595075239398085,
+            "YLQPRTFLL": 0.6241196345293614
+          },
+          "all_norms": {
+            "mcclish": 0.6304992383935597,
+            "frac": 0.2979485529477635,
+            "raw": 0.02979485529477635
+          }
+        },
+        "ipsae_d0dom_beta": {
+          "macro": 0.6398926440724302,
+          "per_epitope": {
+            "GILGFVFTL": 0.6302602028246198,
+            "GLCTLVAML": 0.6355092276144908,
+            "NLVPMVATV": 0.7362534996442776,
+            "TTDPSFLGRY": 0.556843545251638,
+            "YLQPRTFLL": 0.6405967450271248
+          },
+          "all_norms": {
+            "mcclish": 0.6398926440724302,
+            "frac": 0.31579602373761734,
+            "raw": 0.031579602373761735
+          }
+        },
+        "pae_iface_alpha": {
+          "macro": 0.6101166082640138,
+          "per_epitope": {
+            "GILGFVFTL": 0.5763924788837098,
+            "GLCTLVAML": 0.6132946001367054,
+            "NLVPMVATV": 0.6881413881879648,
+            "TTDPSFLGRY": 0.5329757361941104,
+            "YLQPRTFLL": 0.6397788379175788
+          },
+          "all_norms": {
+            "mcclish": 0.6101166082640138,
+            "frac": 0.2592215557016263,
+            "raw": 0.025922155570162635
+          }
+        },
+        "pae_iface_beta": {
+          "macro": 0.6234941391784197,
+          "per_epitope": {
+            "GILGFVFTL": 0.6349527117574763,
+            "GLCTLVAML": 0.5963773069036227,
+            "NLVPMVATV": 0.7318005701797039,
+            "TTDPSFLGRY": 0.5349197206422349,
+            "YLQPRTFLL": 0.6194203864090606
+          },
+          "all_norms": {
+            "mcclish": 0.6234941391784197,
+            "frac": 0.28463886443899733,
+            "raw": 0.028463886443899737
+          }
+        },
+        "pae_iface_tcr": {
+          "macro": 0.6263346611265013,
+          "per_epitope": {
+            "GILGFVFTL": 0.583498888466397,
+            "GLCTLVAML": 0.6361927546138073,
+            "NLVPMVATV": 0.6980197259656971,
+            "TTDPSFLGRY": 0.5502555979552164,
+            "YLQPRTFLL": 0.6637063386313886
+          },
+          "all_norms": {
+            "mcclish": 0.6263346611265013,
+            "frac": 0.2900358561403523,
+            "raw": 0.029003585614035238
+          }
+        },
+        "cdr3_plddt": {
+          "macro": 0.6196483171369535,
+          "per_epitope": {
+            "GILGFVFTL": 0.6002181767430997,
+            "GLCTLVAML": 0.6076555023923444,
+            "NLVPMVATV": 0.7120438946242393,
+            "TTDPSFLGRY": 0.556375548995608,
+            "YLQPRTFLL": 0.6219484629294756
+          },
+          "all_norms": {
+            "mcclish": 0.6196483171369535,
+            "frac": 0.2773318025602115,
+            "raw": 0.027733180256021152
+          }
+        },
+        "freq_inverse": {
+          "macro": 0.49994616352425514,
+          "per_epitope": {
+            "GILGFVFTL": 0.5002043330110052,
+            "GLCTLVAML": 0.4995215311004785,
+            "NLVPMVATV": 0.49976787432534425,
+            "TTDPSFLGRY": 0.5,
+            "YLQPRTFLL": 0.5002370791844476
+          },
+          "all_norms": {
+            "mcclish": 0.49994616352425514,
+            "frac": 0.0498977106960847,
+            "raw": 0.0049897710696084705
+          }
+        },
+        "study_positive_rate": {
+          "macro": 0.5,
+          "per_epitope": {
+            "GILGFVFTL": 0.5,
+            "GLCTLVAML": 0.5,
+            "NLVPMVATV": 0.5,
+            "TTDPSFLGRY": 0.5,
+            "YLQPRTFLL": 0.5
+          },
+          "all_norms": {
+            "mcclish": 0.5,
+            "frac": 0.05000000000000001,
+            "raw": 0.005000000000000001
+          }
+        },
+        "vdjdb_score": {
+          "macro": 0.5022303004951707,
+          "per_epitope": {
+            "GILGFVFTL": 0.5075316672372475,
+            "GLCTLVAML": 0.535899814471243,
+            "NLVPMVATV": 0.4859691159651587,
+            "TTDPSFLGRY": 0.5,
+            "YLQPRTFLL": 0.48175090480220395
+          },
+          "all_norms": {
+            "mcclish": 0.5022303004951707,
+            "frac": 0.05423757094082422,
+            "raw": 0.005423757094082422
+          }
+        },
+        "nndist": {
+          "macro": 0.696089329557017,
+          "per_epitope": {
+            "GILGFVFTL": 0.6940327521458082,
+            "GLCTLVAML": 0.6513157894736842,
+            "NLVPMVATV": 0.645301135752929,
+            "TTDPSFLGRY": 0.7186622507019944,
+            "YLQPRTFLL": 0.771134719710669
+          },
+          "all_norms": {
+            "mcclish": 0.696089329557017,
+            "frac": 0.4225697261583322,
+            "raw": 0.04225697261583323
+          }
+        }
+      },
+      "model": {
+        "macro": 0.7022735145881535,
+        "per_epitope": {
+          "GILGFVFTL": 0.6903940995438511,
+          "GLCTLVAML": 0.6693438140806562,
+          "NLVPMVATV": 0.7105595848027149,
+          "TTDPSFLGRY": 0.6746346029231767,
+          "YLQPRTFLL": 0.7664354715903684
+        },
+        "coef_per_fold": {
+          "GILGFVFTL": [
+            -3.74212080437592,
+            3.143832194344379,
+            0.3938359081474988,
+            2.2790186448146046
+          ],
+          "GLCTLVAML": [
+            -4.178687388078608,
+            4.003230649351637,
+            1.3686662066857431,
+            1.220998805623496
+          ],
+          "NLVPMVATV": [
+            -3.3889735842838955,
+            3.7300304775082878,
+            1.0950010393788607,
+            1.3276866132099923
+          ],
+          "TTDPSFLGRY": [
+            -3.712518413035118,
+            2.901253223036969,
+            1.8134918273936895,
+            1.4761135721780974
+          ],
+          "YLQPRTFLL": [
+            -3.231601169316825,
+            2.82996038344622,
+            1.6834402017417003,
+            0.9022911077519936
+          ]
+        },
+        "all_norms": {
+          "mcclish": 0.7022735145881535,
+          "frac": 0.4343196777174915,
+          "raw": 0.04343196777174915
+        }
+      },
+      "gate1": {
+        "baseline_macro": 0.6974063044730571,
+        "model_macro": 0.7022735145881535,
+        "hardest_baseline": "baselinemodell",
+        "hardest_baseline_macro": 0.6974063044730571,
+        "rivals": {
+          "baselinemodell": 0.6974063044730571,
+          "freq_inverse": 0.49994616352425514,
+          "study_positive_rate": 0.5,
+          "vdjdb_score": 0.5022303004951707,
+          "nndist": 0.696089329557017
+        },
+        "norm": "mcclish",
+        "delta": 0.004867210115096388,
+        "better_in": 2,
+        "n_epitopes": 5,
+        "verdict": "KEIN belastbarer Beitrag — siehe Gate 1 in ENTSCHEIDUNGEN.md"
+      }
+    },
+    "ambiguous_neg": {
+      "n": 2034,
+      "n_pos": 910,
+      "n_studies": 0,
+      "singles": {
+        "ipsae_d0dom_alpha": {
+          "macro": 0.5960431914786434,
+          "per_epitope": {
+            "GILGFVFTL": 0.5351448397305828,
+            "GLCTLVAML": 0.5691445909674407,
+            "NLVPMVATV": 0.731110994268889,
+            "TTDPSFLGRY": 0.5590732048337161,
+            "YLQPRTFLL": 0.5857423275925884
+          },
+          "all_norms": {
+            "mcclish": 0.5960431914786434,
+            "frac": 0.23248206380942243,
+            "raw": 0.02324820638094225
+          }
+        },
+        "ipsae_d0dom_beta": {
+          "macro": 0.5952335506760761,
+          "per_epitope": {
+            "GILGFVFTL": 0.53920779935289,
+            "GLCTLVAML": 0.5443458980044346,
+            "NLVPMVATV": 0.731110994268889,
+            "TTDPSFLGRY": 0.561313150047795,
+            "YLQPRTFLL": 0.600189911706372
+          },
+          "all_norms": {
+            "mcclish": 0.5952335506760761,
+            "frac": 0.23094374628454464,
+            "raw": 0.023094374628454463
+          }
+        },
+        "pae_iface_alpha": {
+          "macro": 0.5791730678117737,
+          "per_epitope": {
+            "GILGFVFTL": 0.5193423167760559,
+            "GLCTLVAML": 0.5510561325708951,
+            "NLVPMVATV": 0.6900993743099006,
+            "TTDPSFLGRY": 0.5333780371231684,
+            "YLQPRTFLL": 0.6019894782788486
+          },
+          "all_norms": {
+            "mcclish": 0.5791730678117737,
+            "frac": 0.20042882884237007,
+            "raw": 0.020042882884237008
+          }
+        },
+        "pae_iface_beta": {
+          "macro": 0.587156480633249,
+          "per_epitope": {
+            "GILGFVFTL": 0.5389401220130674,
+            "GLCTLVAML": 0.5486054382074921,
+            "NLVPMVATV": 0.7280614122719387,
+            "TTDPSFLGRY": 0.5385427515658215,
+            "YLQPRTFLL": 0.5816326791079255
+          },
+          "all_norms": {
+            "mcclish": 0.587156480633249,
+            "frac": 0.2155973132031732,
+            "raw": 0.02155973132031732
+          }
+        },
+        "pae_iface_tcr": {
+          "macro": 0.5898343538915128,
+          "per_epitope": {
+            "GILGFVFTL": 0.519538294828426,
+            "GLCTLVAML": 0.5732290815731124,
+            "NLVPMVATV": 0.6996687523003313,
+            "TTDPSFLGRY": 0.5491432566235322,
+            "YLQPRTFLL": 0.6075923841321622
+          },
+          "all_norms": {
+            "mcclish": 0.5898343538915128,
+            "frac": 0.22068527239387437,
+            "raw": 0.022068527239387438
+          }
+        },
+        "cdr3_plddt": {
+          "macro": 0.585931955670295,
+          "per_epitope": {
+            "GILGFVFTL": 0.5170813992450543,
+            "GLCTLVAML": 0.5542070253238417,
+            "NLVPMVATV": 0.7160734002839266,
+            "TTDPSFLGRY": 0.557589419468976,
+            "YLQPRTFLL": 0.5847085340296763
+          },
+          "all_norms": {
+            "mcclish": 0.585931955670295,
+            "frac": 0.2132707157735605,
+            "raw": 0.02132707157735605
+          }
+        },
+        "freq_inverse": {
+          "macro": 0.49990881501828976,
+          "per_epitope": {
+            "GILGFVFTL": 0.5001138336526932,
+            "GLCTLVAML": 0.4995215311004785,
+            "NLVPMVATV": 0.4997054996087504,
+            "TTDPSFLGRY": 0.5,
+            "YLQPRTFLL": 0.5002032107295266
+          },
+          "all_norms": {
+            "mcclish": 0.49990881501828976,
+            "frac": 0.04982674853475049,
+            "raw": 0.00498267485347505
+          }
+        },
+        "study_positive_rate": {
+          "macro": 0.5,
+          "per_epitope": {
+            "GILGFVFTL": 0.5,
+            "GLCTLVAML": 0.5,
+            "NLVPMVATV": 0.5,
+            "TTDPSFLGRY": 0.5,
+            "YLQPRTFLL": 0.5
+          },
+          "all_norms": {
+            "mcclish": 0.5,
+            "frac": 0.05000000000000001,
+            "raw": 0.005000000000000001
+          }
+        },
+        "vdjdb_score": {
+          "macro": 0.5015279090951358,
+          "per_epitope": {
+            "GILGFVFTL": 0.505803757623844,
+            "GLCTLVAML": 0.5339002111204235,
+            "NLVPMVATV": 0.48634754451046774,
+            "TTDPSFLGRY": 0.5,
+            "YLQPRTFLL": 0.4815880322209436
+          },
+          "all_norms": {
+            "mcclish": 0.5015279090951358,
+            "frac": 0.052903027280757985,
+            "raw": 0.005290302728075799
+          }
+        },
+        "nndist": {
+          "macro": 0.6248142940387125,
+          "per_epitope": {
+            "GILGFVFTL": 0.5144380855143061,
+            "GLCTLVAML": 0.6171665305169798,
+            "NLVPMVATV": 0.6535043903464957,
+            "TTDPSFLGRY": 0.6491132955728981,
+            "YLQPRTFLL": 0.6898491682428829
+          },
+          "all_norms": {
+            "mcclish": 0.6248142940387125,
+            "frac": 0.2871471586735538,
+            "raw": 0.028714715867355377
+          }
+        }
+      },
+      "model": {
+        "macro": 0.6357221016650991,
+        "per_epitope": {
+          "GILGFVFTL": 0.5057959314000338,
+          "GLCTLVAML": 0.6153576846773252,
+          "NLVPMVATV": 0.719122982280877,
+          "TTDPSFLGRY": 0.6521094006363157,
+          "YLQPRTFLL": 0.6862245093309441
+        },
+        "coef_per_fold": {
+          "GILGFVFTL": [
+            -3.7595765973124378,
+            2.844446957942064,
+            0.4916964813415196,
+            1.8870990353706365
+          ],
+          "GLCTLVAML": [
+            -3.811203409416027,
+            3.15461672815049,
+            0.9813994395956113,
+            1.129597946975095
+          ],
+          "NLVPMVATV": [
+            -3.0175800829113135,
+            2.7212413101558672,
+            0.7460438518908186,
+            1.1104712941869295
+          ],
+          "TTDPSFLGRY": [
+            -3.362527208262986,
+            2.2171880897959135,
+            1.2344142954525656,
+            1.3327341880074814
+          ],
+          "YLQPRTFLL": [
+            -3.0060314093962504,
+            2.126159330024542,
+            1.31915109626275,
+            0.7824488998706259
+          ]
+        },
+        "all_norms": {
+          "mcclish": 0.6357221016650991,
+          "frac": 0.3078719931636884,
+          "raw": 0.030787199316368842
+        }
+      },
+      "gate1": {
+        "baseline_macro": 0.6241330753857353,
+        "model_macro": 0.6357221016650991,
+        "hardest_baseline": "nndist",
+        "hardest_baseline_macro": 0.6248142940387125,
+        "rivals": {
+          "baselinemodell": 0.6241330753857353,
+          "freq_inverse": 0.49990881501828976,
+          "study_positive_rate": 0.5,
+          "vdjdb_score": 0.5015279090951358,
+          "nndist": 0.6248142940387125
+        },
+        "norm": "mcclish",
+        "delta": 0.010907807626386656,
+        "better_in": 2,
+        "n_epitopes": 5,
+        "verdict": "KEIN belastbarer Beitrag — siehe Gate 1 in ENTSCHEIDUNGEN.md"
+      }
+    }
+  }
+}

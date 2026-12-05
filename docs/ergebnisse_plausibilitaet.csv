@@ -1,0 +1,7 @@
+modell,macro_auroc,boden
+Sequenz-Teilmodell (Referenz),0.8323,0.706
+Plausibilitaet allein,0.5559,0.4911
+Sequenz + Plausibilitaet,0.8324,0.7109
+Sequenz + pgen_min_log,0.8323,0.7045
+Sequenz + llr_b,0.8315,0.7019
+Sequenz + pgen_b_log,0.8314,0.7015

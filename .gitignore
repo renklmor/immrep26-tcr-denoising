@@ -1,0 +1,91 @@
+# --- Daten: gehören nie ins Repo (harte Regel 6) ---
+# TCRvdb-Labels dürfen nicht weiterverbreitet werden, VDJdb-Dumps bleiben lokal.
+data/
+Data/
+raw/
+interim/
+external/
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.pkl
+*.pickle
+vdjdb*.txt
+cluster_members.txt
+motif_pwms.txt
+*TCRvdb*
+
+# Strukturen und AF3/NetTCRfold-Outputs
+*.cif
+*.mmcif
+*.pdb
+*.pdb.gz
+*.a3m
+*.sto
+msas/
+predictions/
+structures/
+af3_output/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Slurm
+slurm-*.out
+slurm-*.err
+logs/
+
+# Abgeleitete Aggregate, die bewusst versioniert werden, hier freigeben.
+# ENG gefasst (18.10.2026): vorher stand hier `!results/**/*.csv`, womit
+# jede Scorer-Ausgabe versionierbar gewesen waere — also Record-IDs samt
+# Scores, die aus TCRvdb-gelabelten Records abgeleitet sind. Record-Level-
+# Ausgaben gehoeren nach data/ (ignoriert). Hier nur echte Aggregate:
+!results/**/summary_*.csv
+!results/**/aggregate_*.csv
+!docs/**/*.csv
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.venv/
+.venv3*/
+venv/
+env/
+.conda/
+.python-version
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# --- Lokale Arbeitsdateien, nicht ins Repo ---
+ENTSCHEIDUNGEN.md
+
+# --- Editoren / OS ---
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+*.pem
+kaggle.json
+
+.venv314/

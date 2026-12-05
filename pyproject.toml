@@ -1,0 +1,19 @@
+[project]
+name = "immrep26-contest"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.5.4",
+    "pandas>=3.1.0",
+    "scipy>=1.18",
+    "scikit-learn>=1.9",
+    "pyarrow>=22",        # VDJdb-Releases liegen als .parquet
+    "sceptr>=1.2",        # Pfad B/B2, zieht torch und tidytcells
+    "olga>=1.2",          # synthetischer Hintergrund, Pfad A
+]
+
+# Nur fuer Pfad A (tcrdist3+OLGA-Kontrast), der nicht in der Empfehlung ist.
+# Auf arm64-macOS braucht es ein selbst gebautes parasail; Hinweise in
+# docs/DEBRIEF_NACHBAU.md, Abschnitt 6.
+[project.optional-dependencies]
+pfad-a = ["tcrdist3>=0.3"]

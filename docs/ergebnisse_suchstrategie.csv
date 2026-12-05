@@ -1,0 +1,4 @@
+strategie,scheinbar,ehrlich,features,beschreibung
+Stacking AF3 + Sequenz,0.864,0.864,53,"zwei Familienmodelle; feste Kombination"
+LR alle Features,0.862,0.861,53,"keine Auswahl; nur Regularisierung"
+Dreier-Rangmittel,0.865,0.841,3,"drei Features aus 53 gewaehlt"

@@ -1,0 +1,8 @@
+modell,macro_auroc,boden
+"AF3-Teilmodell (Referenz, 27)",0.8095,0.6796
++ alle Streuungsfeatures (78),0.8076,0.6883
++ nur __std (26),0.8099,0.6891
++ nur __range (25),0.8094,0.6887
++ nur __cv (27),0.8088,0.6883
+"nur Streuung, ohne Basis",0.7871,0.6918
+geschachtelt (Auswahl nur auf 4 Epitopen),0.8105,0.6857
